@@ -30,10 +30,10 @@ jobs:
           python-version: "3.12"
 
       - name: 출처 접속 확인
-        run: python3 scripts/market_data.py --check || true
+        run: python3 market-data-repo/scripts/market_data.py --check || true
 
       - name: 시세 수집·지표 계산
-        run: python3 scripts/market_data.py --out data/market_data --csv-dir data/prices
+        run: python3 market-data-repo/scripts/market_data.py --out data/market_data --csv-dir data/prices
 
       - name: 변경 사항 커밋
         run: |
