@@ -1,113 +1,111 @@
-# 시세·지표 표 (2026-12-07 11:02 KST 생성, 완료된 일봉 기준, 출처는 source 열)
+# 시세·지표 표 (2026-12-07 11:35 KST 생성, 완료된 일봉 기준, 출처는 source 열)
 
 | ticker | name | source | last_date | close | ret20 | rs20 | ret60 | rs60 | vs_ma20 | vs_ma50 | vs_ma200 | days_since_high20 | pullback_pct | pullback_vol_ratio | up_day | reclaim_prev_high | vol_ratio | atr_pct | in_progress |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 000250.KQ | 삼천당제약 | naver | 2026-12-04 | 190,000.00 | 11.37 | 0.95 | 16.56 | 30.04 | 11.43 | 2.82 | -43.53 | 3 | -8.76 | 0.67 | N | N | 1.00 | 9.07 | Y |
-| 247540.KQ | 에코프로비엠 | naver | 2026-12-04 | 90,000.00 | 6.51 | -3.91 | -15.65 | -2.18 | 3.14 | -7.87 | -38.09 | 3 | -9.45 | 0.70 | N | N | 0.92 | 6.93 | Y |
-| 086520.KQ | 에코프로 | naver | 2026-12-04 | 70,900.00 | 4.57 | -5.85 | -14.06 | -0.58 | 2.26 | -6.55 | -35.17 | 3 | -9.94 | 0.66 | N | N | 1.00 | 7.09 | Y |
-| 028300.KQ | HLB | naver | 2026-12-04 | 28,800.00 | -7.99 | -18.41 | -12.59 | 0.88 | -0.47 | -19.45 | -34.39 | 5 | -10.66 | 0.89 | N | N | 0.91 | 5.38 | Y |
-| 196170.KQ | 알테오젠 | naver | 2026-12-04 | 183,100.00 | -8.91 | -19.32 | -35.98 | -22.50 | 3.33 | -12.84 | -29.49 | 3 | -9.45 | 0.49 | N | N | 0.76 | 5.95 | Y |
-| ^KQ11 | 코스닥 | naver | 2026-12-04 | 711.39 | 10.42 | 0.00 | -13.48 | 0.00 | 3.84 | -5.38 | -23.52 | 0 | -6.74 | — | N | N | 1.56 | 4.28 | Y |
-| 267260.KS | HD현대일렉트릭 | naver | 2026-12-04 | 548,000.00 | 46.13 | 42.54 | -28.18 | -3.11 | 28.91 | 10.91 | -33.93 | 1 | -20.52 | — | N | N | 2.29 | 7.43 | Y |
-| 010120.KS | LS ELECTRIC | naver | 2026-12-04 | 160,600.00 | 34.96 | 31.36 | -22.42 | 2.66 | 27.90 | 3.92 | -15.78 | 1 | -13.49 | — | N | N | 1.92 | 7.14 | Y |
-| 032830.KS | 삼성생명 | naver | 2026-12-04 | 272,000.00 | 15.25 | 11.66 | -12.82 | 12.25 | 9.23 | 5.57 | -5.45 | 0 | -6.45 | — | N | N | 1.13 | 6.34 | Y |
-| 034020.KS | 두산에너빌리티 | naver | 2026-12-04 | 50,500.00 | 11.85 | 8.26 | -42.55 | -17.48 | 12.20 | -13.18 | -40.75 | 1 | -13.39 | — | N | N | 1.82 | 6.65 | Y |
-| 003670.KS | 포스코퓨처엠 | naver | 2026-12-04 | 180,400.00 | 11.02 | 7.42 | -1.20 | 23.87 | 5.88 | 3.79 | -6.24 | 1 | -8.19 | — | N | N | 1.24 | 6.07 | Y |
-| 012450.KS | 한화에어로스페이스 | naver | 2026-12-04 | 728,000.00 | 10.47 | 6.88 | -29.93 | -4.86 | 11.81 | -6.27 | -33.19 | 0 | -7.70 | — | N | N | 1.71 | 5.23 | Y |
-| 066570.KS | LG전자 | naver | 2026-12-04 | 154,000.00 | 10.39 | 6.80 | -28.04 | -2.97 | 9.84 | -5.46 | -10.26 | 1 | -9.57 | — | N | N | 1.39 | 6.08 | Y |
-| 009150.KS | 삼성전기 | naver | 2026-12-04 | 981,000.00 | 9.73 | 6.14 | -32.53 | -7.46 | 13.89 | -13.18 | -13.03 | 0 | -13.13 | — | N | N | 1.63 | 8.84 | Y |
-| 000660.KS | SK하이닉스 | naver | 2026-12-04 | 1,268,000.00 | 7.82 | 4.23 | -28.88 | -3.81 | 7.71 | -7.49 | -17.95 | 0 | -13.00 | — | N | N | 1.40 | 7.66 | Y |
-| 402340.KS | SK스퀘어 | naver | 2026-12-04 | 802,000.00 | 6.65 | 3.05 | -28.71 | -3.64 | 9.18 | -6.31 | -16.49 | 0 | -12.75 | — | N | N | 1.15 | 7.96 | Y |
-| 011200.KS | HMM | naver | 2026-12-04 | 23,250.00 | 5.92 | 2.33 | 8.39 | 33.46 | 6.02 | 5.01 | 10.60 | 0 | -2.75 | — | Y | N | 1.07 | 2.85 | Y |
-| 028260.KS | 삼성물산 | naver | 2026-12-04 | 292,500.00 | 5.79 | 2.19 | -23.83 | 1.24 | 7.67 | -1.38 | -15.04 | 0 | -8.27 | — | N | N | 0.98 | 5.81 | Y |
-| 086790.KS | 하나금융지주 | naver | 2026-12-04 | 124,100.00 | 4.90 | 1.31 | -10.66 | 14.42 | 2.14 | 1.14 | 0.78 | 0 | -4.38 | — | Y | Y | 1.30 | 3.55 | Y |
-| 068270.KS | 셀트리온 | naver | 2026-12-04 | 217,500.00 | 4.32 | 0.72 | 16.75 | 41.82 | 1.90 | 9.65 | 13.89 | 1 | -5.27 | — | N | N | 1.10 | 3.61 | Y |
-| 042660.KS | 한화오션 | naver | 2026-12-04 | 49,250.00 | 3.36 | -0.24 | -43.59 | -18.51 | 7.56 | -13.20 | -49.27 | 0 | -9.35 | — | N | N | 0.92 | 5.63 | Y |
-| 055550.KS | 신한지주 | naver | 2026-12-04 | 87,700.00 | 0.69 | -2.91 | -23.00 | 2.07 | 1.39 | -4.91 | -10.95 | 14 | -10.21 | 0.80 | Y | N | 0.99 | 3.73 | Y |
-| 009540.KS | HD한국조선해양 | naver | 2026-12-04 | 243,500.00 | -0.20 | -3.80 | -30.73 | -5.65 | 4.16 | -6.15 | -32.01 | 0 | -7.12 | — | N | N | 1.17 | 4.34 | Y |
-| 316140.KS | 우리금융지주 | naver | 2026-12-04 | 31,500.00 | -0.63 | -4.23 | -7.89 | 17.18 | -0.40 | -1.41 | -3.60 | 14 | -8.82 | 0.87 | N | N | 0.92 | 3.10 | Y |
-| 005930.KS | 삼성전자 | naver | 2026-12-04 | 190,900.00 | -1.34 | -4.94 | -29.30 | -4.22 | 0.01 | -13.09 | -21.42 | 15 | -23.15 | 0.94 | N | N | 1.45 | 6.28 | Y |
-| 105560.KS | KB금융 | naver | 2026-12-04 | 149,900.00 | -1.51 | -5.11 | -14.78 | 10.29 | -1.07 | -4.66 | -6.74 | 11 | -13.07 | 1.06 | N | N | 1.00 | 3.92 | Y |
-| 064350.KS | 현대로템 | naver | 2026-12-04 | 70,300.00 | -1.54 | -5.13 | -44.73 | -19.66 | 5.39 | -15.58 | -55.70 | 1 | -9.93 | — | N | N | 0.95 | 5.99 | Y |
-| 005490.KS | POSCO홀딩스 | naver | 2026-12-04 | 262,000.00 | -1.69 | -5.28 | -21.91 | 3.16 | 0.26 | -6.72 | -23.35 | 15 | -14.77 | 0.85 | N | N | 1.11 | 3.93 | Y |
-| 000270.KS | 기아 | naver | 2026-12-04 | 98,600.00 | -1.69 | -5.29 | -23.21 | 1.86 | 4.36 | -3.94 | -28.93 | 0 | -4.77 | — | N | N | 1.44 | 4.35 | Y |
-| 012330.KS | 현대모비스 | naver | 2026-12-04 | 345,000.00 | -2.40 | -6.00 | -20.14 | 4.93 | 0.30 | -1.77 | -23.58 | 0 | -7.95 | — | N | N | 1.23 | 6.43 | Y |
-| 329180.KS | HD현대중공업 | naver | 2026-12-04 | 255,000.00 | -2.67 | -6.27 | -43.21 | -18.14 | -0.50 | -18.18 | -48.22 | 15 | -16.04 | 0.52 | N | N | 1.12 | 4.87 | Y |
-| 005380.KS | 현대차 | naver | 2026-12-04 | 271,000.00 | -3.56 | -7.15 | -31.04 | -5.97 | 1.23 | -8.36 | -40.00 | 0 | -9.80 | — | N | N | 1.83 | 5.59 | Y |
-| 051910.KS | LG화학 | naver | 2026-12-04 | 224,000.00 | -4.07 | -7.66 | -19.86 | 5.21 | 1.91 | -6.10 | -24.21 | 17 | -24.27 | 0.77 | N | N | 0.96 | 4.94 | Y |
-| 006400.KS | 삼성SDI | naver | 2026-12-04 | 455,000.00 | -4.11 | -7.70 | -15.90 | 9.17 | 2.06 | -8.75 | -8.80 | 14 | -25.68 | 0.72 | N | N | 0.96 | 7.18 | Y |
-| 035720.KS | 카카오 | naver | 2026-12-04 | 30,650.00 | -4.22 | -7.81 | -16.14 | 8.93 | -1.83 | -2.50 | -23.07 | 18 | -15.02 | 0.82 | N | N | 0.87 | 4.37 | Y |
-| 010140.KS | 삼성중공업 | naver | 2026-12-04 | 15,440.00 | -4.93 | -8.52 | -27.85 | -2.78 | -0.91 | -9.74 | -34.67 | 15 | -21.70 | 0.95 | N | N | 1.25 | 5.60 | Y |
-| 373220.KS | LG에너지솔루션 | naver | 2026-12-04 | 313,000.00 | -7.40 | -10.99 | -13.66 | 11.42 | -0.48 | -11.13 | -16.98 | 19 | -15.13 | 1.37 | N | N | 0.44 | 4.43 | Y |
-| 017670.KS | SK텔레콤 | naver | 2026-12-04 | 70,600.00 | -8.67 | -12.26 | -24.73 | 0.34 | -4.65 | -9.25 | -19.28 | 14 | -26.33 | 1.54 | N | N | 1.88 | 6.56 | Y |
-| 207940.KS | 삼성바이오로직스 | naver | 2026-12-04 | 1,310,000.00 | -13.13 | -16.72 | -9.95 | 15.12 | -4.33 | -4.20 | -9.88 | 19 | -19.23 | 0.70 | Y | N | 1.05 | 3.73 | Y |
-| 035420.KS | NAVER | naver | 2026-12-04 | 162,600.00 | -13.79 | -17.38 | -25.41 | -0.34 | -3.76 | -8.19 | -21.24 | 17 | -26.78 | 1.07 | N | N | 0.80 | 4.17 | Y |
-| 015760.KS | 한국전력 | naver | 2026-12-04 | 25,650.00 | -15.62 | -19.22 | -21.68 | 3.39 | -4.03 | -9.31 | -31.68 | 17 | -23.54 | 1.38 | N | N | 1.01 | 4.00 | Y |
-| ^KS11 | 코스피 | naver | 2026-12-04 | 5,241.55 | 3.59 | 0.00 | -25.07 | 0.00 | 2.71 | -8.15 | -19.59 | 0 | -8.02 | — | N | N | 1.13 | 4.71 | Y |
-
-## 오류
-- AAPL: yahoo AAPL: HTTP Error 429: Too Many Requests / stooq AAPL: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- MSFT: yahoo MSFT: HTTP Error 429: Too Many Requests / stooq MSFT: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- NVDA: yahoo NVDA: HTTP Error 429: Too Many Requests / stooq NVDA: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- AMZN: yahoo AMZN: HTTP Error 429: Too Many Requests / stooq AMZN: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- GOOGL: yahoo GOOGL: HTTP Error 429: Too Many Requests / stooq GOOGL: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- META: yahoo META: HTTP Error 429: Too Many Requests / stooq META: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- AVGO: yahoo AVGO: HTTP Error 429: Too Many Requests / stooq AVGO: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- TSLA: yahoo TSLA: HTTP Error 429: Too Many Requests / stooq TSLA: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- BRK-B: yahoo BRK-B: HTTP Error 429: Too Many Requests / stooq BRK-B: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- JPM: yahoo JPM: HTTP Error 429: Too Many Requests / stooq JPM: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- V: yahoo V: HTTP Error 429: Too Many Requests / stooq V: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- MA: yahoo MA: HTTP Error 429: Too Many Requests / stooq MA: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- LLY: yahoo LLY: HTTP Error 429: Too Many Requests / stooq LLY: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- UNH: yahoo UNH: HTTP Error 429: Too Many Requests / stooq UNH: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- XOM: yahoo XOM: HTTP Error 429: Too Many Requests / stooq XOM: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- COST: yahoo COST: HTTP Error 429: Too Many Requests / stooq COST: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- WMT: yahoo WMT: HTTP Error 429: Too Many Requests / stooq WMT: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- NFLX: yahoo NFLX: HTTP Error 429: Too Many Requests / stooq NFLX: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- AMD: yahoo AMD: HTTP Error 429: Too Many Requests / stooq AMD: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- ORCL: yahoo ORCL: HTTP Error 429: Too Many Requests / stooq ORCL: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- CRM: yahoo CRM: HTTP Error 429: Too Many Requests / stooq CRM: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- ADBE: yahoo ADBE: HTTP Error 429: Too Many Requests / stooq ADBE: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- PLTR: yahoo PLTR: HTTP Error 429: Too Many Requests / stooq PLTR: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- MU: yahoo MU: HTTP Error 429: Too Many Requests / stooq MU: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- QCOM: yahoo QCOM: HTTP Error 429: Too Many Requests / stooq QCOM: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- INTC: yahoo INTC: HTTP Error 429: Too Many Requests / stooq INTC: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- CSCO: yahoo CSCO: HTTP Error 429: Too Many Requests / stooq CSCO: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- IBM: yahoo IBM: HTTP Error 429: Too Many Requests / stooq IBM: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- GE: yahoo GE: HTTP Error 429: Too Many Requests / stooq GE: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- CAT: yahoo CAT: HTTP Error 429: Too Many Requests / stooq CAT: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- BA: yahoo BA: HTTP Error 429: Too Many Requests / stooq BA: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- GS: yahoo GS: HTTP Error 429: Too Many Requests / stooq GS: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- MS: yahoo MS: HTTP Error 429: Too Many Requests / stooq MS: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- BAC: yahoo BAC: HTTP Error 429: Too Many Requests / stooq BAC: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- HD: yahoo HD: HTTP Error 429: Too Many Requests / stooq HD: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- PG: yahoo PG: HTTP Error 429: Too Many Requests / stooq PG: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- KO: yahoo KO: HTTP Error 429: Too Many Requests / stooq KO: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- JNJ: yahoo JNJ: HTTP Error 429: Too Many Requests / stooq JNJ: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- ABBV: yahoo ABBV: HTTP Error 429: Too Many Requests / stooq ABBV: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- MRK: yahoo MRK: HTTP Error 429: Too Many Requests / stooq MRK: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- ISRG: yahoo ISRG: HTTP Error 429: Too Many Requests / stooq ISRG: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- NOW: yahoo NOW: HTTP Error 429: Too Many Requests / stooq NOW: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- UBER: yahoo UBER: HTTP Error 429: Too Many Requests / stooq UBER: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- PANW: yahoo PANW: HTTP Error 429: Too Many Requests / stooq PANW: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- CRWD: yahoo CRWD: HTTP Error 429: Too Many Requests / stooq CRWD: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- ANET: yahoo ANET: HTTP Error 429: Too Many Requests / stooq ANET: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- LRCX: yahoo LRCX: HTTP Error 429: Too Many Requests / stooq LRCX: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- AMAT: yahoo AMAT: HTTP Error 429: Too Many Requests / stooq AMAT: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- KLAC: yahoo KLAC: HTTP Error 429: Too Many Requests / stooq KLAC: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- TXN: yahoo TXN: HTTP Error 429: Too Many Requests / stooq TXN: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- ^GSPC: yahoo ^GSPC: HTTP Error 429: Too Many Requests / stooq ^GSPC: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- ^IXIC: yahoo ^IXIC: HTTP Error 429: Too Many Requests / stooq ^IXIC: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- XLK: yahoo XLK: HTTP Error 429: Too Many Requests / stooq XLK: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- XLF: yahoo XLF: HTTP Error 429: Too Many Requests / stooq XLF: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- XLE: yahoo XLE: HTTP Error 429: Too Many Requests / stooq XLE: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- XLV: yahoo XLV: HTTP Error 429: Too Many Requests / stooq XLV: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- XLI: yahoo XLI: HTTP Error 429: Too Many Requests / stooq XLI: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- XLY: yahoo XLY: HTTP Error 429: Too Many Requests / stooq XLY: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- XLP: yahoo XLP: HTTP Error 429: Too Many Requests / stooq XLP: no rows ('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name=')
-- XLU: yahoo XLU: HTTP Error 429: Too Many Requests / <urlopen error timed out>
-- XLB: yahoo XLB: HTTP Error 429: Too Many Requests / <urlopen error timed out>
-- XLRE: yahoo XLRE: HTTP Error 429: Too Many Requests / <urlopen error timed out>
-- XLC: yahoo XLC: HTTP Error 429: Too Many Requests / <urlopen error timed out>
-- SMH: yahoo SMH: HTTP Error 429: Too Many Requests / <urlopen error timed out>
-- KRW=X: yahoo KRW=X: HTTP Error 429: Too Many Requests
+| 000250.KQ | — | yfinance | 2026-12-04 | 189,500.00 | 11.41 | 0.99 | 16.26 | 29.73 | 11.05 | 2.50 | -43.68 | 3 | -8.76 | 0.67 | N | N | 1.00 | 9.00 | Y |
+| 247540.KQ | — | yfinance | 2026-12-04 | 89,100.00 | 7.22 | -3.20 | -16.49 | -3.02 | 2.07 | -8.85 | -39.45 | 3 | -9.45 | 0.70 | N | N | 0.92 | 7.20 | Y |
+| 086520.KQ | — | yfinance | 2026-12-04 | 70,000.00 | 5.74 | -4.68 | -15.15 | -1.68 | 0.73 | -7.79 | -35.99 | 3 | -9.94 | 0.66 | N | N | 1.00 | 7.29 | Y |
+| 028300.KQ | — | yfinance | 2026-12-04 | 28,650.00 | -8.32 | -18.74 | -13.05 | 0.43 | -0.91 | -19.71 | -34.71 | 5 | -10.66 | 0.89 | N | N | 0.91 | 4.87 | Y |
+| 196170.KQ | — | yfinance | 2026-12-04 | 183,000.00 | -8.73 | -19.15 | -36.01 | -22.54 | 3.10 | -13.02 | -29.54 | 3 | -9.45 | 0.49 | N | N | 0.76 | 5.87 | Y |
+| ^KQ11 | — | yfinance | 2026-12-04 | 711.39 | 10.42 | 0.00 | -13.48 | 0.00 | 3.84 | -5.38 | -23.52 | 0 | -6.74 | — | N | N | 1.56 | 4.28 | Y |
+| 267260.KS | — | yfinance | 2026-12-04 | 528,000.00 | 44.59 | 41.00 | -30.55 | -5.47 | 24.70 | 7.01 | -36.32 | 1 | -20.52 | — | N | N | 2.29 | 7.81 | Y |
+| 010120.KS | — | yfinance | 2026-12-04 | 155,700.00 | 33.65 | 30.05 | -24.78 | 0.29 | 23.82 | 0.68 | -18.36 | 1 | -13.49 | — | N | N | 1.92 | 7.61 | Y |
+| 032830.KS | — | yfinance | 2026-12-04 | 271,000.00 | 15.57 | 11.97 | -13.14 | 11.93 | 8.52 | 4.99 | -5.82 | 0 | -5.92 | — | N | N | 1.13 | 6.42 | Y |
+| 000660.KS | — | yfinance | 2026-12-04 | 1,253,000.00 | 12.83 | 9.24 | -28.36 | -3.29 | 6.34 | -8.45 | -18.90 | 0 | -13.00 | — | N | N | 1.40 | 7.62 | Y |
+| 009150.KS | — | yfinance | 2026-12-04 | 965,000.00 | 10.92 | 7.33 | -33.63 | -8.56 | 11.76 | -14.52 | -14.43 | 0 | -13.13 | — | N | N | 1.63 | 9.20 | Y |
+| 034020.KS | — | yfinance | 2026-12-04 | 49,500.00 | 10.74 | 7.14 | -43.69 | -18.61 | 9.76 | -15.05 | -41.94 | 0 | -12.25 | — | N | N | 1.82 | 6.61 | Y |
+| 003670.KS | — | yfinance | 2026-12-04 | 178,500.00 | 10.32 | 6.73 | -2.25 | 22.83 | 4.37 | 2.55 | -7.25 | 1 | -8.19 | — | N | N | 1.24 | 5.90 | Y |
+| 066570.KS | — | yfinance | 2026-12-04 | 152,500.00 | 10.03 | 6.43 | -28.74 | -3.67 | 8.45 | -6.42 | -11.14 | 1 | -9.57 | — | N | N | 1.39 | 6.25 | Y |
+| 402340.KS | — | yfinance | 2026-12-04 | 793,000.00 | 9.53 | 5.94 | -29.51 | -4.44 | 7.55 | -7.39 | -17.42 | 0 | -12.75 | — | N | N | 1.15 | 7.98 | Y |
+| 012450.KS | — | yfinance | 2026-12-04 | 721,000.00 | 9.24 | 5.65 | -30.61 | -5.53 | 10.47 | -7.27 | -33.85 | 0 | -7.57 | — | N | N | 1.71 | 5.26 | Y |
+| 011200.KS | — | yfinance | 2026-12-04 | 23,350.00 | 5.90 | 2.30 | 8.86 | 33.93 | 6.17 | 5.23 | 11.02 | 0 | -2.75 | — | Y | N | 1.07 | 2.91 | Y |
+| 028260.KS | — | yfinance | 2026-12-04 | 288,500.00 | 5.48 | 1.89 | -24.87 | 0.20 | 5.96 | -2.79 | -16.22 | 0 | -8.27 | — | N | N | 0.98 | 6.05 | Y |
+| 086790.KS | — | yfinance | 2026-12-04 | 124,000.00 | 4.82 | 1.22 | -9.86 | 15.21 | 2.12 | 1.18 | 0.74 | 0 | -4.38 | — | Y | Y | 1.30 | 3.47 | Y |
+| 068270.KS | — | yfinance | 2026-12-04 | 218,000.00 | 3.32 | -0.28 | 17.02 | 42.09 | 2.00 | 9.75 | 14.14 | 1 | -5.27 | — | N | N | 1.10 | 3.57 | Y |
+| 042660.KS | — | yfinance | 2026-12-04 | 48,750.00 | 2.96 | -0.64 | -44.16 | -19.09 | 6.19 | -14.13 | -49.79 | 0 | -9.35 | — | N | N | 0.92 | 5.68 | Y |
+| 009540.KS | — | yfinance | 2026-12-04 | 242,500.00 | 1.04 | -2.55 | -31.01 | -5.94 | 3.64 | -6.61 | -32.30 | 0 | -6.92 | — | N | N | 1.17 | 4.29 | Y |
+| 316140.KS | — | yfinance | 2026-12-04 | 31,500.00 | 1.03 | -2.57 | -7.24 | 17.83 | -0.23 | -1.19 | -3.55 | 14 | -8.69 | 0.87 | N | N | 0.92 | 3.09 | Y |
+| 055550.KS | — | yfinance | 2026-12-04 | 87,200.00 | 0.58 | -3.02 | -22.80 | 2.27 | 0.99 | -5.25 | -11.40 | 14 | -10.01 | 0.80 | N | N | 0.99 | 3.70 | Y |
+| 005930.KS | — | yfinance | 2026-12-04 | 188,800.00 | 0.05 | -3.54 | -28.86 | -3.79 | -1.38 | -13.95 | -22.25 | 15 | -21.76 | 0.94 | N | N | 1.45 | 6.27 | Y |
+| 105560.KS | — | yfinance | 2026-12-04 | 149,300.00 | -0.36 | -3.96 | -14.47 | 10.60 | -1.29 | -4.83 | -7.06 | 11 | -13.07 | 1.06 | N | N | 1.00 | 3.92 | Y |
+| 005490.KS | — | yfinance | 2026-12-04 | 260,500.00 | -0.90 | -4.49 | -21.72 | 3.35 | -0.29 | -7.26 | -23.79 | 15 | -14.77 | 0.85 | N | N | 1.11 | 3.92 | Y |
+| 012330.KS | — | yfinance | 2026-12-04 | 343,500.00 | -1.58 | -5.17 | -20.49 | 4.59 | -0.34 | -2.20 | -23.89 | 0 | -7.95 | — | N | N | 1.23 | 6.30 | Y |
+| 000270.KS | — | yfinance | 2026-12-04 | 97,900.00 | -2.39 | -5.99 | -23.75 | 1.32 | 3.37 | -4.73 | -29.45 | 0 | -4.77 | — | N | N | 1.44 | 4.43 | Y |
+| 005380.KS | — | yfinance | 2026-12-04 | 269,500.00 | -2.64 | -6.23 | -30.76 | -5.69 | 0.30 | -9.01 | -40.35 | 0 | -9.80 | — | N | N | 1.83 | 5.71 | Y |
+| 064350.KS | — | yfinance | 2026-12-04 | 69,300.00 | -3.08 | -6.67 | -45.52 | -20.45 | 3.56 | -16.98 | -56.34 | 1 | -9.93 | — | N | N | 0.95 | 6.25 | Y |
+| 329180.KS | — | yfinance | 2026-12-04 | 253,500.00 | -3.43 | -7.02 | -43.54 | -18.47 | -1.39 | -18.81 | -48.54 | 15 | -16.04 | 0.52 | N | N | 1.12 | 4.99 | Y |
+| 006400.KS | — | yfinance | 2026-12-04 | 451,000.00 | -3.63 | -7.23 | -16.64 | 8.44 | 0.82 | -9.62 | -9.60 | 14 | -25.68 | 0.72 | N | N | 0.96 | 7.02 | Y |
+| 051910.KS | — | yfinance | 2026-12-04 | 221,000.00 | -4.74 | -8.34 | -20.93 | 4.14 | 0.35 | -7.49 | -25.24 | 17 | -24.27 | 0.77 | N | N | 0.96 | 5.05 | Y |
+| 010140.KS | — | yfinance | 2026-12-04 | 15,380.00 | -5.06 | -8.66 | -28.13 | -3.06 | -1.60 | -10.11 | -34.91 | 15 | -21.70 | 0.95 | N | N | 1.25 | 5.84 | Y |
+| 035720.KS | — | yfinance | 2026-12-04 | 30,450.00 | -5.73 | -9.32 | -16.69 | 8.38 | -2.72 | -3.23 | -23.57 | 18 | -15.02 | 0.82 | N | N | 0.87 | 4.21 | Y |
+| 373220.KS | — | yfinance | 2026-12-04 | 310,500.00 | -8.00 | -11.59 | -14.34 | 10.73 | -1.45 | -12.05 | -17.68 | 19 | -15.13 | 1.37 | N | N | 0.44 | 4.50 | Y |
+| 017670.KS | — | yfinance | 2026-12-04 | 70,200.00 | -8.47 | -12.07 | -24.18 | 0.89 | -5.10 | -9.75 | -19.73 | 14 | -26.33 | 1.54 | N | N | 1.88 | 6.25 | Y |
+| 207940.KS | — | yfinance | 2026-12-04 | 1,314,000.00 | -13.32 | -16.92 | -10.37 | 14.70 | -4.08 | -4.11 | -10.18 | 19 | -19.23 | 0.70 | Y | N | 1.05 | 3.90 | Y |
+| 035420.KS | — | yfinance | 2026-12-04 | 162,200.00 | -14.72 | -18.32 | -25.60 | -0.52 | -4.23 | -8.49 | -21.44 | 17 | -26.78 | 1.07 | N | N | 0.80 | 4.06 | Y |
+| 015760.KS | — | yfinance | 2026-12-04 | 25,500.00 | -16.12 | -19.71 | -22.14 | 2.93 | -4.90 | -10.03 | -32.10 | 17 | -23.54 | 1.38 | N | N | 1.01 | 3.99 | Y |
+| ^KS11 | — | yfinance | 2026-12-04 | 5,241.55 | 3.59 | 0.00 | -25.07 | 0.00 | 2.71 | -8.15 | -19.59 | 0 | -8.02 | — | N | N | 1.13 | 4.71 | Y |
+| PANW | — | yfinance | 2026-12-04 | 466.61 | 48.29 | 49.06 | 37.85 | 41.73 | 29.89 | 25.82 | 59.83 | 1 | -6.19 | — | Y | N | 1.03 | 5.71 | N |
+| ANET | — | yfinance | 2026-12-04 | 196.05 | 23.18 | 23.95 | 3.74 | 7.62 | 5.21 | 3.58 | 14.93 | 14 | -27.17 | 0.99 | N | N | 0.68 | 6.63 | N |
+| CRWD | — | yfinance | 2026-12-04 | 267.31 | 23.07 | 23.84 | 27.99 | 31.87 | 16.17 | 9.37 | 46.88 | 1 | -6.72 | — | N | N | 0.90 | 6.35 | N |
+| TSLA | — | yfinance | 2026-12-04 | 410.65 | 19.48 | 20.25 | 12.95 | 16.83 | 5.20 | 7.42 | 7.74 | 1 | -5.15 | — | N | N | 0.91 | 4.67 | N |
+| PLTR | — | yfinance | 2026-12-04 | 177.92 | 14.79 | 15.56 | 7.27 | 11.15 | 6.86 | -2.08 | 14.33 | 1 | -4.36 | — | N | N | 0.65 | 5.22 | N |
+| CSCO | — | yfinance | 2026-12-04 | 109.46 | 14.35 | 15.12 | 2.28 | 6.16 | 11.52 | 4.54 | 5.71 | 1 | -6.08 | — | Y | N | 0.96 | 3.64 | N |
+| KLAC | — | yfinance | 2026-12-04 | 145.65 | 12.38 | 13.15 | -17.67 | -13.79 | -0.08 | -10.52 | -19.88 | 16 | -25.52 | 0.87 | N | N | 0.99 | 7.58 | N |
+| INTC | — | yfinance | 2026-12-04 | 58.51 | 11.98 | 12.75 | -41.68 | -37.80 | 0.91 | -27.46 | -33.57 | 16 | -23.26 | 0.78 | N | N | 0.85 | 7.75 | N |
+| AMD | — | yfinance | 2026-12-04 | 451.14 | 11.56 | 12.33 | -10.42 | -6.54 | -5.86 | -15.02 | 2.45 | 15 | -37.64 | 1.30 | N | N | 0.77 | 9.38 | N |
+| MU | — | yfinance | 2026-12-04 | 727.08 | 10.77 | 11.54 | -25.60 | -21.72 | 2.60 | -14.99 | -7.44 | 16 | -33.77 | 1.19 | N | N | 0.93 | 9.29 | N |
+| IBM | — | yfinance | 2026-12-04 | 270.61 | 10.27 | 11.04 | 16.43 | 20.32 | 11.00 | 12.83 | 10.93 | 0 | -3.85 | — | N | N | 1.60 | 3.34 | N |
+| AVGO | — | yfinance | 2026-12-04 | 317.18 | 8.80 | 9.57 | -11.94 | -8.06 | -3.56 | -5.99 | -13.63 | 15 | -24.83 | 1.15 | N | N | 0.87 | 6.27 | N |
+| GE | — | yfinance | 2026-12-04 | 336.82 | 7.02 | 7.79 | 4.07 | 7.95 | 2.47 | 6.44 | 3.76 | 15 | -10.93 | 0.70 | N | N | 0.85 | 2.73 | N |
+| COST | — | yfinance | 2026-12-04 | 1,105.04 | 6.62 | 7.39 | 26.08 | 29.97 | 1.33 | 8.22 | 12.38 | 12 | -4.96 | 1.13 | Y | N | 0.89 | 1.64 | N |
+| LRCX | — | yfinance | 2026-12-04 | 196.50 | 6.27 | 7.04 | -33.89 | -30.01 | -5.42 | -21.77 | -30.27 | 16 | -29.00 | 0.95 | N | N | 0.75 | 8.45 | N |
+| CAT | — | yfinance | 2026-12-04 | 586.44 | 5.92 | 6.69 | -26.98 | -23.10 | 2.69 | -12.82 | -26.30 | 15 | -17.19 | 0.90 | N | N | 0.80 | 4.32 | N |
+| PG | — | yfinance | 2026-12-04 | 175.88 | 5.25 | 6.02 | 23.83 | 27.71 | 2.90 | 8.84 | 16.56 | 0 | -1.45 | — | Y | Y | 0.93 | 1.54 | N |
+| XLI | — | yfinance | 2026-12-04 | 170.65 | 5.03 | 5.81 | 0.33 | 4.21 | 2.63 | 1.89 | -1.36 | 1 | -1.54 | — | N | N | 0.97 | 2.13 | N |
+| LLY | — | yfinance | 2026-12-04 | 1,424.07 | 4.47 | 5.25 | 26.96 | 30.84 | 1.76 | 8.68 | 25.56 | 13 | -9.07 | 1.06 | Y | Y | 0.94 | 2.82 | N |
+| QCOM | — | yfinance | 2026-12-04 | 161.97 | 3.90 | 4.67 | -7.92 | -4.04 | -3.61 | -6.69 | -5.73 | 15 | -18.69 | 0.95 | N | N | 0.75 | 5.62 | N |
+| XLC | — | yfinance | 2026-12-04 | 108.03 | 3.54 | 4.31 | -2.79 | 1.09 | 1.27 | 0.41 | -3.25 | 2 | -3.28 | 0.55 | N | N | 0.86 | 2.54 | N |
+| META | — | yfinance | 2026-12-04 | 625.70 | 3.41 | 4.18 | -2.82 | 1.06 | 0.81 | -5.44 | -0.23 | 2 | -5.08 | 0.63 | N | N | 0.87 | 4.05 | N |
+| HD | — | yfinance | 2026-12-04 | 356.79 | 2.63 | 3.40 | 17.48 | 21.37 | 1.97 | 9.87 | 8.01 | 6 | -4.30 | 0.88 | Y | Y | 0.66 | 2.47 | N |
+| XLU | — | yfinance | 2026-12-04 | 44.41 | 2.56 | 3.33 | 5.21 | 9.09 | 1.60 | 4.52 | 0.28 | 0 | -1.31 | — | N | N | 0.82 | 1.33 | N |
+| V | — | yfinance | 2026-12-04 | 430.97 | 2.17 | 2.94 | 17.58 | 21.46 | 2.24 | 6.47 | 21.83 | 0 | -1.47 | — | Y | N | 0.68 | 2.00 | N |
+| XLE | — | yfinance | 2026-12-04 | 62.91 | 2.08 | 2.85 | -2.54 | 1.35 | 1.00 | -2.31 | 4.70 | 14 | -8.34 | 0.83 | Y | N | 0.70 | 2.05 | N |
+| XLY | — | yfinance | 2026-12-04 | 119.95 | 1.96 | 2.73 | 7.37 | 11.25 | 0.81 | 3.73 | 3.89 | 15 | -8.34 | 0.92 | N | N | 0.72 | 2.31 | N |
+| MA | — | yfinance | 2026-12-04 | 668.06 | 1.85 | 2.62 | 18.34 | 22.22 | 2.10 | 7.06 | 21.44 | 2 | -2.86 | 0.78 | Y | Y | 0.79 | 2.04 | N |
+| BRK-B | — | yfinance | 2026-12-04 | 581.95 | 1.68 | 2.45 | 14.78 | 18.66 | 0.45 | 6.02 | 15.01 | 15 | -5.25 | 0.92 | Y | Y | 0.77 | 1.45 | N |
+| XLP | — | yfinance | 2026-12-04 | 92.62 | 1.50 | 2.27 | 12.20 | 16.08 | 1.37 | 5.29 | 8.73 | 0 | -1.54 | — | Y | Y | 0.71 | 1.56 | N |
+| TXN | — | yfinance | 2026-12-04 | 282.19 | 1.45 | 2.22 | 9.56 | 13.44 | -2.26 | -2.45 | 4.88 | 15 | -22.77 | 0.89 | N | N | 0.79 | 6.18 | N |
+| GOOGL | — | yfinance | 2026-12-04 | 285.39 | 1.00 | 1.77 | -14.19 | -10.31 | 0.04 | -8.34 | -15.02 | 14 | -13.85 | 0.98 | N | N | 0.75 | 4.24 | N |
+| AMAT | — | yfinance | 2026-12-04 | 321.60 | 0.89 | 1.66 | -29.06 | -25.18 | -6.70 | -20.60 | -27.98 | 16 | -28.47 | 1.02 | N | N | 0.76 | 7.93 | N |
+| AAPL | — | yfinance | 2026-12-04 | 345.87 | 0.57 | 1.34 | 5.99 | 9.87 | -1.51 | 0.34 | 12.65 | 14 | -5.62 | 0.93 | N | N | 0.77 | 2.12 | N |
+| KO | — | yfinance | 2026-12-04 | 95.72 | 0.54 | 1.32 | 10.24 | 14.12 | -1.11 | 2.71 | 13.06 | 13 | -6.91 | 1.20 | Y | Y | 1.03 | 1.87 | N |
+| XLB | — | yfinance | 2026-12-04 | 52.59 | 0.50 | 1.27 | 4.08 | 7.96 | 2.20 | 3.11 | 2.76 | 18 | -9.70 | 0.91 | Y | Y | 0.98 | 1.99 | N |
+| ABBV | — | yfinance | 2026-12-04 | 289.55 | 0.45 | 1.22 | 14.25 | 18.13 | -0.47 | 2.05 | 18.02 | 6 | -6.47 | 1.11 | Y | Y | 1.13 | 2.36 | N |
+| XLV | — | yfinance | 2026-12-04 | 185.38 | 0.25 | 1.02 | 12.33 | 16.21 | 0.63 | 3.51 | 14.39 | 13 | -7.64 | 1.25 | Y | Y | 0.85 | 1.97 | N |
+| XLRE | — | yfinance | 2026-12-04 | 44.36 | 0.14 | 0.91 | 3.91 | 7.79 | 1.16 | 3.68 | 1.80 | 18 | -5.63 | 0.86 | Y | Y | 0.70 | 1.45 | N |
+| ^IXIC | — | yfinance | 2026-12-04 | 24,186.78 | -0.53 | 0.24 | -7.27 | -3.38 | -1.10 | -5.87 | -4.10 | 16 | -12.23 | 1.12 | N | N | 0.89 | 2.99 | N |
+| WMT | — | yfinance | 2026-12-04 | 126.76 | -0.75 | 0.02 | 19.89 | 23.77 | -0.88 | 5.24 | 6.53 | 6 | -6.11 | 1.06 | Y | Y | 0.80 | 2.24 | N |
+| XLK | — | yfinance | 2026-12-04 | 160.81 | -0.97 | -0.20 | -13.08 | -9.20 | -1.92 | -10.31 | -6.63 | 16 | -16.09 | 1.26 | N | N | 0.83 | 4.27 | N |
+| JNJ | — | yfinance | 2026-12-04 | 268.29 | -0.99 | -0.22 | 1.23 | 5.11 | -2.32 | 0.22 | 6.43 | 13 | -9.52 | 1.19 | Y | Y | 0.88 | 2.32 | N |
+| XOM | — | yfinance | 2026-12-04 | 162.30 | -1.20 | -0.42 | -1.15 | 2.73 | -0.41 | -3.92 | 3.18 | 14 | -8.76 | 1.04 | Y | N | 0.76 | 2.10 | N |
+| SMH | — | yfinance | 2026-12-04 | 440.79 | -1.55 | -0.78 | -21.33 | -17.45 | -4.08 | -16.00 | -16.35 | 16 | -23.76 | 0.99 | N | N | 0.82 | 6.70 | N |
+| MRK | — | yfinance | 2026-12-04 | 144.56 | -1.62 | -0.85 | 0.49 | 4.37 | 1.46 | 0.23 | 11.06 | 15 | -12.02 | 1.14 | Y | Y | 1.09 | 3.14 | N |
+| BA | — | yfinance | 2026-12-04 | 169.49 | -1.74 | -0.97 | -17.24 | -13.36 | 0.78 | -4.89 | -18.62 | 2 | -4.84 | 0.81 | N | N | 0.84 | 3.09 | N |
+| XLF | — | yfinance | 2026-12-04 | 56.45 | -1.83 | -1.06 | -0.39 | 3.49 | -0.98 | 0.74 | 4.17 | 15 | -7.87 | 1.21 | N | N | 0.87 | 1.79 | N |
+| AMZN | — | yfinance | 2026-12-04 | 254.52 | -2.19 | -1.42 | 1.04 | 4.93 | -1.88 | -0.50 | 2.85 | 18 | -14.30 | 0.93 | N | N | 0.79 | 4.08 | N |
+| KRW=X | — | yfinance | 2026-12-07 | 1,316.16 | -3.42 | -2.64 | -2.12 | 1.76 | -1.33 | -1.59 | -8.16 | 10 | -2.83 | — | N | N | — | 0.87 | N |
+| GS | — | yfinance | 2026-12-04 | 819.50 | -5.13 | -4.36 | -19.16 | -15.28 | -4.44 | -7.06 | -13.69 | 16 | -17.13 | 1.18 | N | N | 0.83 | 3.69 | N |
+| BAC | — | yfinance | 2026-12-04 | 46.80 | -5.31 | -4.54 | -24.68 | -20.80 | -4.62 | -8.24 | -14.06 | 17 | -9.14 | 0.76 | N | N | 1.21 | 2.49 | N |
+| JPM | — | yfinance | 2026-12-04 | 317.85 | -5.78 | -5.01 | -9.65 | -5.77 | -3.06 | -4.45 | -2.38 | 15 | -10.95 | 1.04 | N | N | 0.91 | 2.48 | N |
+| UBER | — | yfinance | 2026-12-04 | 64.56 | -6.14 | -5.37 | -11.03 | -7.14 | -4.04 | -5.12 | -10.46 | 18 | -11.18 | 0.95 | N | N | 0.91 | 3.73 | N |
+| MS | — | yfinance | 2026-12-04 | 169.90 | -6.87 | -6.10 | -19.62 | -15.74 | -4.62 | -7.39 | -12.55 | 14 | -15.33 | 1.06 | N | N | 0.99 | 3.47 | N |
+| UNH | — | yfinance | 2026-12-04 | 362.16 | -8.48 | -7.71 | -6.15 | -2.27 | -2.12 | -5.77 | -2.55 | 13 | -23.14 | 1.99 | N | N | 0.77 | 4.46 | N |
+| ISRG | — | yfinance | 2026-12-04 | 421.63 | -10.01 | -9.24 | 16.97 | 20.85 | -2.02 | -1.83 | -0.70 | 19 | -14.13 | 0.77 | Y | Y | 0.68 | 3.35 | N |
+| ADBE | — | yfinance | 2026-12-04 | 218.60 | -11.30 | -10.53 | -12.15 | -8.27 | -5.21 | -8.74 | -10.66 | 13 | -15.10 | 1.01 | Y | N | 1.18 | 3.98 | N |
+| NFLX | — | yfinance | 2026-12-04 | 57.98 | -11.56 | -10.79 | -23.72 | -19.84 | -4.43 | -10.46 | -26.68 | 16 | -12.39 | 0.81 | N | N | 1.06 | 3.35 | N |
+| ORCL | — | yfinance | 2026-12-04 | 97.52 | -15.32 | -14.55 | -36.00 | -32.12 | -13.73 | -22.17 | -35.39 | 16 | -26.08 | 0.63 | N | N | 1.87 | 7.71 | N |
+| MSFT | — | yfinance | 2026-12-04 | 450.00 | -15.87 | -15.10 | -8.44 | -4.56 | -10.18 | -12.92 | 0.64 | 18 | -18.63 | 1.08 | N | N | 1.00 | 3.63 | N |
+| NOW | — | yfinance | 2026-12-04 | 84.46 | -17.49 | -16.72 | -35.61 | -31.73 | -10.21 | -29.08 | -24.98 | 18 | -19.68 | 0.83 | N | N | 1.06 | 5.43 | N |
+| CRM | — | yfinance | 2026-12-04 | 180.23 | -18.96 | -18.19 | -25.70 | -21.82 | -9.36 | -18.15 | -8.91 | 14 | -23.69 | 1.42 | N | N | 1.27 | 5.54 | N |
+| NVDA | — | yfinance | 2026-12-04 | 138.81 | -23.44 | -22.67 | -36.33 | -32.45 | -11.63 | -28.71 | -31.21 | 19 | -36.12 | 3.49 | N | N | 0.90 | 9.38 | N |
+| ^GSPC | — | yfinance | 2026-12-04 | 7,297.07 | -0.77 | 0.00 | -3.88 | 0.00 | -0.83 | -3.49 | -0.95 | 15 | -10.06 | 0.95 | N | N | 0.92 | 2.13 | N |
