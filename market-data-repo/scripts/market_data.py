@@ -22,6 +22,8 @@
 - 2026-12-02 최초 작성 (Yahoo)
 - 2026-12-04 네이버·Stooq 대체 출처 추가
 - 2026-12-07 --csv-dir 옵션 추가(종목별 일봉 CSV 저장, GitHub Actions 수집용), 생성 시각 UTC 병기
+- 2026-12-07 첫 Actions 실행 결과 반영: 미국 Yahoo 직접 호출 429·Stooq HTML 응답으로 미국 전부 실패 → yfinance·Nasdaq 출처 추가,
+  한국도 yfinance 우선(네이버 차트 종가가 KRX 종가와 달라 대체거래소 시간외 포함으로 추정, 예: 현대차 12/4 271,000 vs KRX 269,500)
 """
 import argparse, json, sys, time, math, csv, io, os, re, datetime as dt
 import urllib.request, urllib.error
@@ -150,14 +152,86 @@ def fetch_stooq(ticker):
     return info, rows, in_progress, "stooq"
 
 
-def fetch_any(ticker):
-    srcs = [fetch_yahoo]
-    if ticker in FX:
-        pass
-    elif is_kr(ticker):
-        srcs.append(fetch_naver)
+# ---------- 출처 4: yfinance 라이브러리 (Yahoo, 2026-12-07 추가) ----------
+# GitHub Actions 서버에서 Yahoo chart API를 직접 부르면 429(요청 과다)가 난다(12/7 첫 실행).
+# yfinance는 브라우저 흉내(curl_cffi)로 접속해 이 제한을 덜 받는다. 설치: pip install yfinance
+def fetch_yf(ticker):
+    import yfinance as yf  # noqa
+    df = yf.Ticker(ticker).history(period="1y", interval="1d", auto_adjust=False, actions=False)
+    if df is None or df.empty:
+        raise RuntimeError(f"yfinance {ticker}: empty")
+    rows = []
+    for idx, r in df.iterrows():
+        o, h, l, c = (float(r[k]) for k in ("Open", "High", "Low", "Close"))
+        if any(math.isnan(x) for x in (o, h, l, c)):
+            continue
+        adj = float(r["Adj Close"]) if "Adj Close" in df.columns and not math.isnan(float(r["Adj Close"])) else c
+        v = float(r.get("Volume", 0) or 0)
+        rows.append({"date": idx.date().isoformat(), "o": o, "h": h, "l": l, "c": c, "v": v, "adj": adj})
+    if not rows:
+        raise RuntimeError(f"yfinance {ticker}: no rows")
+    if is_kr(ticker):
+        now = dt.datetime.now(KST)
+        in_progress = (rows[-1]["date"] == now.date().isoformat() and now.weekday() < 5
+                       and dt.time(9, 0) <= now.time() < dt.time(15, 40))
+        cur, exch = "KRW", "KRX"
     else:
-        srcs.append(fetch_stooq)
+        now = dt.datetime.now(ET)
+        in_progress = (rows[-1]["date"] == now.date().isoformat() and now.weekday() < 5
+                       and dt.time(9, 30) <= now.time() < dt.time(16, 0))
+        cur, exch = ("KRW" if ticker in FX else "USD"), "US"
+    info = {"name": None, "currency": cur, "exchange": exch, "live_price": rows[-1]["c"],
+            "live_time_utc": dt.datetime.now(dt.timezone.utc).isoformat()}
+    return info, rows, in_progress, "yfinance"
+
+
+# ---------- 출처 5: Nasdaq 공개 API (미국, 2026-12-07 추가) ----------
+NASDAQ_ETF = set(US_SECTOR_ETF) | {"SPY", "QQQ", "GLD"}
+
+
+def fetch_nasdaq(ticker):
+    if ticker.startswith("^") or ticker in FX:
+        raise RuntimeError("nasdaq: index/fx not supported")
+    sym = ticker.replace("-", ".")
+    ac = "etf" if ticker in NASDAQ_ETF else "stocks"
+    today = dt.date.today()
+    url = (f"https://api.nasdaq.com/api/quote/{urllib.request.quote(sym)}/historical?assetclass={ac}"
+           f"&fromdate={(today - dt.timedelta(days=400)).isoformat()}&todate={today.isoformat()}&limit=400")
+    req = urllib.request.Request(url, headers={**UA, "Accept": "application/json, text/plain, */*",
+                                               "Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com/"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        js = json.loads(r.read())
+    trows = (((js.get("data") or {}).get("tradesTable") or {}).get("rows")) or []
+    num = lambda s: float(str(s).replace("$", "").replace(",", "") or "nan")  # noqa
+    rows = []
+    for t in trows:
+        try:
+            m, d, y = t["date"].split("/")
+            rows.append({"date": f"{y}-{m}-{d}", "o": num(t["open"]), "h": num(t["high"]), "l": num(t["low"]),
+                         "c": num(t["close"]), "v": num(t.get("volume") or 0), "adj": num(t["close"])})
+        except (KeyError, ValueError):
+            continue
+    rows = [r for r in rows if not math.isnan(r["c"])]
+    rows.sort(key=lambda r: r["date"])
+    if not rows:
+        raise RuntimeError(f"nasdaq {ticker}: no rows")
+    now = dt.datetime.now(ET)
+    in_progress = (rows[-1]["date"] == now.date().isoformat() and now.weekday() < 5
+                   and dt.time(9, 30) <= now.time() < dt.time(16, 0))
+    info = {"name": None, "currency": "USD", "exchange": "US", "live_price": rows[-1]["c"],
+            "live_time_utc": dt.datetime.now(dt.timezone.utc).isoformat()}
+    return info, rows, in_progress, "nasdaq(비수정)"
+
+
+def fetch_any(ticker):
+    # 2026-12-07: 순서 변경. 한국은 KRX 정규장 종가를 위해 yfinance 우선(네이버 차트는 대체거래소 시간외 포함 종가로 보임),
+    # 미국은 Yahoo 직접 호출이 429로 막혀 yfinance → Nasdaq → Yahoo 직접 → Stooq.
+    if ticker in FX:
+        srcs = [fetch_yf, fetch_yahoo]
+    elif is_kr(ticker):
+        srcs = [fetch_yf, fetch_naver, fetch_yahoo]
+    else:
+        srcs = [fetch_yf, fetch_nasdaq, fetch_yahoo, fetch_stooq]
     errs = []
     for f in srcs:
         try:
@@ -240,7 +314,8 @@ def save_csv(csv_dir, ticker, rows, src, in_progress):
 
 
 def check():
-    tests = [("yahoo", fetch_yahoo, "^GSPC"), ("yahoo-KR", fetch_yahoo, "005380.KS"),
+    tests = [("yfinance", fetch_yf, "LLY"), ("yfinance-KR", fetch_yf, "005380.KS"), ("nasdaq", fetch_nasdaq, "LLY"),
+             ("yahoo", fetch_yahoo, "^GSPC"), ("yahoo-KR", fetch_yahoo, "005380.KS"),
              ("naver", fetch_naver, "005380.KS"), ("stooq", fetch_stooq, "LLY")]
     ok = 0
     for name, f, t in tests:
