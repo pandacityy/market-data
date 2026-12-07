@@ -1,0 +1,48 @@
+# 시세 자동 수집 (GitHub Actions)
+# - Claude 실행 환경은 시세 사이트 접속이 막혀 있어, GitHub 서버가 대신 시세를 받아 이 저장소에 저장한다.
+# - 결과: data/market_data.json · data/market_data.md (지표 표), data/prices/<티커>.csv (1년 일봉)
+# - 시각은 UTC 기준. GitHub 예약 실행은 보통 5~20분 늦게 시작될 수 있다.
+name: market-data
+
+on:
+  schedule:
+    - cron: "30 21 * * 1-5"   # 06:30 KST (화~토) — 미국 정규장 마감 후, 09:30 아침 보고용
+    - cron: "45 6 * * 1-5"    # 15:45 KST (월~금) — 한국 장 마감 후, 16:00 중간 보고용
+    - cron: "30 14 * * 1-5"   # 23:30 KST (월~금) — 23:45 점검용(한국 확정 일봉 재확인)
+  workflow_dispatch: {}        # 수동 실행 버튼
+
+permissions:
+  contents: write
+
+concurrency:
+  group: market-data
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 출처 접속 확인
+        run: python3 scripts/market_data.py --check || true
+
+      - name: 시세 수집·지표 계산
+        run: python3 scripts/market_data.py --out data/market_data --csv-dir data/prices
+
+      - name: 변경 사항 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "변경 없음"
+          else
+            git commit -m "data: $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M KST') 시세 갱신"
+            git push
+          fi
