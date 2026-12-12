@@ -1,4 +1,4 @@
-# 시세·지표 표 (2026-12-12 16:12 KST 생성, 완료된 일봉 기준, 출처는 source 열)
+# 시세·지표 표 (2026-12-12 20:26 KST 생성, 완료된 일봉 기준, 출처는 source 열)
 
 | ticker | name | source | last_date | close | ret20 | rs20 | ret60 | rs60 | vs_ma20 | vs_ma50 | vs_ma200 | days_since_high20 | pullback_pct | pullback_vol_ratio | up_day | reclaim_prev_high | vol_ratio | atr_pct | in_progress |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
