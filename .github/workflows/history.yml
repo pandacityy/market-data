@@ -1,0 +1,41 @@
+# 장기 일봉 수집 (2026-12-23 추가) — 10년치, S&P500·코스피 상위 200·지수 ETF
+# 처음 한 번은 Actions 탭에서 'Run workflow'로 수동 실행. 이후 매월 1일 06:40 KST 자동 갱신.
+name: history-data
+
+on:
+  schedule:
+    - cron: "40 21 1 * *"   # 매월 1일 21:40 UTC = 2일 06:40 KST
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: market-data
+  cancel-in-progress: false
+
+jobs:
+  history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 라이브러리 설치
+        run: pip install yfinance pandas lxml finance-datareader
+      - name: 10년 일봉 수집
+        run: python3 market-data-repo/scripts/history_fetch.py --years 10 --out data/history
+      - name: 변경 사항 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add data/history
+          if git diff --cached --quiet; then
+            echo "변경 없음"
+          else
+            git commit -m "history: $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M KST') 10년 일봉 갱신"
+            git pull --rebase
+            git push
+          fi
