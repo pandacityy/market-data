@@ -52,7 +52,11 @@ jobs:
 
           def sp500():
               try:
-                  t = pd.read_html("https://en.wikipedia.org/wiki/List_of_S%26P_500_companies")[0]
+                  import io, urllib.request
+                  req = urllib.request.Request("https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
+                                               headers={"User-Agent": "Mozilla/5.0 (market-data history fetch)"})
+                  html = urllib.request.urlopen(req, timeout=30).read().decode()
+                  t = pd.read_html(io.StringIO(html))[0]
                   return [s.replace(".", "-") for s in t["Symbol"].tolist()]
               except Exception as e:
                   print("S&P500 목록 실패:", e)
